@@ -1,0 +1,22 @@
+{
+  "type": "block",
+  "target": {
+    "type": "gun",
+    "values": []
+  },
+  "blocks": [
+    "#minecraft:mineable/pickaxe",
+    "#minecraft:mineable/shovel",
+    "#minecraft:mineable/axe",
+    "#minecraft:mineable/hoe",
+    "#minecraft:wool"
+  ],
+  "block_break": {
+    "type": "dynamic_damage",
+    "tier": "minecraft:diamond"
+  },
+  "pierce": {
+    "type": "never"
+  },
+  "drop": false
+}

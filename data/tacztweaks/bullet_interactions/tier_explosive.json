@@ -1,0 +1,26 @@
+{
+  "type": "block",
+  "target": {
+    "type": "gun",
+    "values": [
+      "lradd:m202",
+      "tacz:m320",
+      "tacz:rpg7"
+    ]
+  },
+  "blocks": [
+    "#minecraft:mineable/pickaxe",
+    "#minecraft:mineable/shovel",
+    "#minecraft:mineable/axe",
+    "#minecraft:mineable/hoe",
+    "#minecraft:wool"
+  ],
+  "block_break": {
+    "type": "dynamic_damage",
+    "tier": "minecraft:iron"
+  },
+  "pierce": {
+    "type": "never"
+  },
+  "drop": false
+}
