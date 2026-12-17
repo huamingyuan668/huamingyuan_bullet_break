@@ -10,7 +10,7 @@
 
 ## 内容
 
-本数据包只包含枪械穿透所需的 `tacztweaks` 数据：
+本数据包包含枪械穿透数据和配套手雷定义：
 
 ```text
 data/tacztweaks/bullet_interactions/
@@ -19,13 +19,18 @@ data/tacztweaks/bullet_interactions/
 ├── tier_iron.json
 ├── tier_diamond.json
 └── tier_explosive.json
+
+data/lrtactical/index/throwable/
+├── m67.json
+└── rgn.json
 ```
 
 - 五档枪械分组：木镐、石镐、铁镐、钻石镐、爆炸。
 - 各档位的 `blocks` 列表覆盖 `#minecraft:mineable/pickaxe`、`#minecraft:mineable/shovel`、`#minecraft:mineable/axe`、`#minecraft:mineable/hoe` 和 `#minecraft:wool`。
+- `data/lrtactical/index/throwable/`：m67 与 rgn 的手雷定义。
 - 动态档位判定、贯穿次数和伤害衰减由 [hmarmorpen](https://github.com/huamingyuan668/hmarmorpen) 模组实现。
 
-本数据包不包含枪械配方、投掷物定义、加载函数、空投、背包或其他整合包玩法内容。
+本数据包不包含枪械配方、加载函数、空投、背包或其他整合包玩法内容。
 
 ## 安装
 
