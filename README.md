@@ -5,18 +5,27 @@
 - 作者：华铭苑
 - 适用版本：Minecraft 1.20.1 / Forge 47.x
 - 前置：TaCZ 1.2.0+、TaCZ Tweaks 2.15.0+
-- 必须搭配：`hmarmorpen` 模组
+- 必须搭配：[hmarmorpen](https://github.com/huamingyuan668/hmarmorpen) 模组
 - 许可证：GPL-3.0-only
 
 ## 内容
 
-- `data/tacztweaks/bullet_interactions/`：木镐、石镐、铁镐、钻石镐、爆炸五档枪械的方块交互数据。
-- 各档位的 `blocks` 列表覆盖 `#minecraft:mineable/pickaxe`、`#minecraft:mineable/shovel`、`#minecraft:mineable/axe`、`#minecraft:mineable/hoe` 和 `#minecraft:wool`。
-- `data/minecraft/recipes/`：木炭制火药、煤制火药的配方补充。
-- `data/lrtactical/index/throwable/`：m67 与 rgn 的投掷物定义。
-- `data/huamingyuan/functions/load.mcfunction` 与 `data/minecraft/tags/functions/load.json`：加载函数。
+本数据包只包含枪械穿透所需的 `tacztweaks` 数据：
 
-动态档位判定、贯穿次数和伤害衰减由 `hmarmorpen` 模组实现，本数据包只提供枪械分组和方块列表。
+```text
+data/tacztweaks/bullet_interactions/
+├── tier_wood.json
+├── tier_stone.json
+├── tier_iron.json
+├── tier_diamond.json
+└── tier_explosive.json
+```
+
+- 五档枪械分组：木镐、石镐、铁镐、钻石镐、爆炸。
+- 各档位的 `blocks` 列表覆盖 `#minecraft:mineable/pickaxe`、`#minecraft:mineable/shovel`、`#minecraft:mineable/axe`、`#minecraft:mineable/hoe` 和 `#minecraft:wool`。
+- 动态档位判定、贯穿次数和伤害衰减由 [hmarmorpen](https://github.com/huamingyuan668/hmarmorpen) 模组实现。
+
+本数据包不包含枪械配方、投掷物定义、加载函数、空投、背包或其他整合包玩法内容。
 
 ## 安装
 
